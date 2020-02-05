@@ -13,7 +13,7 @@ _________________________________________________________
 ## Table of Contents: 
  0. [Abstract](https://github.com/EISy-as-Py/EISy-as-Py/wiki#abstract)
  1. [Team](https://github.com/EISy-as-Py/EISy-as-Py/wiki#team)
- 2. [Data](https://github.com/EISy-as-Py/EISy-as-Py/wiki#data)
+ 2. [Data](https://github.com/EISy-as-Py/EISy-as-Py/wiki#data-sets)
  3. [Scope](https://github.com/EISy-as-Py/EISy-as-Py/wiki#scope-and-project-outline)
  4. [Project Status](https://github.com/EISy-as-Py/EISy-as-Py/wiki#status-bugs-and-timeline)
 _________________________________________________________
