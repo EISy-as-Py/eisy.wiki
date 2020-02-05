@@ -10,6 +10,13 @@ The overall goal is to have a python package that can facilitate high quality da
 
 We will build upon some existing tools which can model EIS based on Electrical (but rarely Electrochemical!) data, and/or other tools that can import and process data but are currently not set up to generate a broad database of information! 
 _________________________________________________________
+## Table of Contents: 
+ 0. [Abstract](https://github.com/EISy-as-Py/EISy-as-Py/wiki#abstract)
+ 1. [Team](https://github.com/EISy-as-Py/EISy-as-Py/wiki#team)
+ 2. [Data](https://github.com/EISy-as-Py/EISy-as-Py/wiki#data)
+ 3. [Scope](https://github.com/EISy-as-Py/EISy-as-Py/wiki#scope-and-project-outline)
+ 4. [Project Status](https://github.com/EISy-as-Py/EISy-as-Py/wiki#status-bugs-and-timeline)
+_________________________________________________________
 
 ## TEAM:
 
@@ -92,7 +99,7 @@ This section (Near the end? Up at the top?) will serve as a Link and Summary rep
 
 _________________________________________________________________________
 
-## STATUS, known BUGS, and TIMELINE:
+## STATUS, BUGS, and TIMELINE:
 
 Again, list of things that we are actively working on. When the work is underway this might be the Backlog/TO-DO section, and we'll turn the SCOPE/GOALS section into the SUCCESS-STATUS section that accumulates the parts that actually work! 
  
