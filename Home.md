@@ -6,9 +6,14 @@ Created 2020-02-04, by D.Hurt following our first ever Group Planning Meeting an
 _________________________________________________________
 
 ## ABSTRACT:
+_(1-Minute Project Pitch)_
 The overall goal is to have a python package that can facilitate high quality data manipulation in regards to EIS battery experiments. 
+Open source tools exist already to process some EIS information which we will study and build from, but we're specifically looking to add the following utilities which aren't out there to our understanding:
 
-We will build upon some existing tools which can model EIS based on Electrical (but rarely Electrochemical!) data, and/or other tools that can import and process data but are currently not set up to generate a broad database of information! 
+ * "Scan Quality Determination" - Given a test scan, there are many things that can go wrong and we want to be able to Identify a 'failed' or 'error' test, which may have to be re-ran. 
+ * "Recognize EIS features and generate standard visualizations"
+ * "Database Setup/Output" based on a users' needs/experiment metadata, and storing output data there
+ * 
 _________________________________________________________
 ## Table of Contents: 
  0. [Abstract](https://github.com/EISy-as-Py/EISy-as-Py/wiki#abstract)
@@ -21,7 +26,7 @@ _________________________________________________________
 ## TEAM:
 
 #### Maria Politi:
- * __Affiliated Labs/Projects:__ [Adler, Pozzo Group](www.depts.washington.edu/pozzorg):
+ * __Affiliated Labs/Projects:__ [Adler + Pozzo Groups](www.depts.washington.edu/pozzorg):
      * Redox Flow Battery R&D
      * Long-term Research Goal is High-Throughput experiments to ID new electrolytes(?) to use in next-gen (first gen? haha) Redox Flow Batteries.
      * Personal Research Project(s): Setting up Database collection methods, to be used to quickly Upload/Preprocess/store info for these "High Throughput Experiments", to be Mined later and discover results!
@@ -56,7 +61,7 @@ We plan to use a variety of EIS data sets from a variety of testing equipment, w
  * __WhattevaDaFuq We have at the WCET?__: 
 
 We would like to have the code process a wide variety of EIS results, so it would be great to get EIS data from as many different sources (and types of batteries/circuits) as possible! Options:
- * __Pozzo Lab (Maria)__: They initiated the project, but we don't know how much data they already have for us to use and work with. But hopefully they will have some to use. 
+ * __Adler Lab (Maria)__: They initiated the project, but we don't know how much data they already have for us to use and work with. As of our meeting on 2020-05-02 they don't have data for us, BUT they have equipment will be useful in making sure our importers work for their exported data types.
  * __BenAn Batteries (David)__: We're a private company? They may or may not be okay with us publishing our data. HOWEVER my boss Tom is a cool guy (as are my coworkers in Shanghai) so I think as long as we can be sure that we're not publishing that EIS data, we can probably use it to help and train the model. ESPECIALLY since it will be open source and my coworkers can use it if it's good, so we would love to know that it works for our cells!
  * __Schwartz Lab (Mihyun)__: Again. They own the WCET. I bet they have lots of very different EIS stuff they can share. 
   
